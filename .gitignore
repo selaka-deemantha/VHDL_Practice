@@ -1,0 +1,38 @@
+## Schematic Generation
+schem/db/
+schem/*.qws
+schem/*.bsf
+schem/*.pdf
+*.bak
+
+## Source Files
+src/**/ip/**
+!src/**/ip/**/
+!src/**/ip/**/*.xci
+!src/**/ip/**/*.xml
+
+## Simulation Files
+tb/tb_logs/**
+tb/modelsim_lib/**
+!tb/tb_logs/**/
+!**/.gitkeep
+
+## Vivado Project
+work_proj/*
+!work_proj/*.xpr
+
+## Questa/ModelSim
+!tb/modelsim_lib/**/modelsim.ini
+!tb/modelsim_lib/**/library.cfg
+**/_info
+**/_vmake
+**/_lib*.qdb
+**/_lib*.qpg
+**/_lib*.qtl
+**/*.wlf
+**/*.vstf
+**/transcript
+**/vsim.wlf
+
+## Inconsistencies (Specific to project)
+!src/**/ip/creonic_enc_turbo/**

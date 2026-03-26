@@ -1,0 +1,14 @@
+unsigned represents a vecotr of bits that interpreted as a 
+non negative integer ( 0,1,2...)
+we can do arithmatic ( +, -, /, *) directly on them
+
+is it a wire or variable ?
+it depends on how we declare it:
+ as a signal:
+    signal cnt : unsigned(3 downto 0);
+
+    this behave like a wire 
+
+
+we cannot perform arithmatic on std_logic types
+
